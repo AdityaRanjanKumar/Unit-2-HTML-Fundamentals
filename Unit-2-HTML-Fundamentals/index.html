@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Coding Club - Web Dev Event</title>
+</head>
+<body>
+
+    <header>
+        <h1>Campus Coding Club</h1>
+        <p>Welcome to our first-year Web Development and Python club page.</p>
+        <nav>
+            <a href="#about">About</a> |
+            <a href="#schedule">Schedule</a> |
+            <a href="#media">Media</a> |
+            <a href="#register">Join Club</a>
+        </nav>
+        <hr>
+    </header>
+
+    <main>
+        <article id="about">
+            <h2>Web Development Bootcamp 2026</h2>
+            <p>Posted on <time datetime="2026-12-19">19 Dec 2026</time></p>
+
+            <figure>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/6/61/HTML5_logo_and_wordmark.svg" alt="HTML5 Logo" width="140" height="140">
+                <figcaption>HTML5 Bootcamp for 1st Semester Students</figcaption>
+            </figure>
+
+            <p>Our college coding club is organizing a 3-day bootcamp for beginners. Anyone who wants to learn <strong>HTML</strong>, <strong>CSS</strong>, and <em>basic JavaScript</em> can join. No prior coding experience is needed.</p>
+
+            <h3>What We Will Cover</h3>
+            <ol>
+                <li>Basic HTML tags and page structure</li>
+                <li>Making tables and forms</li>
+                <li>Adding images, audio, and video</li>
+                <li>Hosting projects on GitHub</li>
+            </ol>
+
+            <h3>Tools Needed</h3>
+            <dl>
+                <dt>VS Code</dt>
+                <dd>Code editor for writing HTML and CSS files.</dd>
+                <dt>Chrome Browser</dt>
+                <dd>To run our pages and check them in DevTools.</dd>
+                <dt>GitHub</dt>
+                <dd>To upload and share our practical projects.</dd>
+            </dl>
+        </article>
+
+        <hr>
+
+        <section id="schedule">
+            <h2>Bootcamp Schedule</h2>
+            <table border="1" cellpadding="6">
+                <thead>
+                    <tr>
+                        <th>Day</th>
+                        <th>Topic</th>
+                        <th>Time</th>
+                        <th>Room</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Day 1</td>
+                        <td>HTML Basics &amp; Lists</td>
+                        <td>10:00 AM - 12:00 PM</td>
+                        <td>Lab 101</td>
+                    </tr>
+                    <tr>
+                        <td>Day 2</td>
+                        <td>Tables, Forms &amp; Semantic Tags</td>
+                        <td>10:00 AM - 12:00 PM</td>
+                        <td>Lab 101</td>
+                    </tr>
+                    <tr>
+                        <td>Day 3</td>
+                        <td>Media Tags &amp; Mini Project</td>
+                        <td>02:00 PM - 04:00 PM</td>
+                        <td>Lab 102</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="3"><strong>Total Duration</strong></td>
+                        <td><strong>6 Hours</strong></td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+        <hr>
+
+        <section id="media">
+            <h2>Event Media</h2>
+
+            <h3>Club Intro Audio</h3>
+            <audio controls>
+                <source src="" type="audio/mpeg">
+                Your browser does not support audio.
+            </audio>
+
+            <h3>Last Year Highlights</h3>
+            <video width="360" controls>
+                <source src="" type="video/mp4">
+                Your browser does not support video.
+            </video>
+
+            <h3>Reference Video</h3>
+            <iframe
+                src="https://www.youtube.com/embed/pQN-pnXPaVg"
+                width="450"
+                height="250"
+                title="HTML Tutorial"
+                allowfullscreen>
+            </iframe>
+        </section>
+
+        <hr>
+
+        <section id="register">
+            <h2>Registration Form</h2>
+            <form action="#" method="POST">
+                <label for="name">Full Name:</label><br>
+                <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                <br><br>
+
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                <br><br>
+
+                <label for="password">Password:</label><br>
+                <input type="password" id="password" name="password" required minlength="6">
+                <br><br>
+
+                <label for="phone">Phone Number:</label><br>
+                <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="10 digit number">
+                <br><br>
+
+                <label for="dob">Date of Birth:</label><br>
+                <input type="date" id="dob" name="dob">
+                <br><br>
+
+                <label for="branch">Branch:</label><br>
+                <select id="branch" name="branch">
+                    <option value="cse-aiml">B.Tech CSE (AI/ML)</option>
+                    <option value="cse">B.Tech CSE</option>
+                    <option value="ece">B.Tech ECE</option>
+                </select>
+                <br><br>
+
+                <p>Preferred Timing:</p>
+                <input type="radio" id="morning" name="slot" value="morning">
+                <label for="morning">Morning</label>
+                <input type="radio" id="evening" name="slot" value="evening">
+                <label for="evening">Evening</label>
+                <br><br>
+
+                <p>Interests:</p>
+                <input type="checkbox" id="html" name="interest" value="html">
+                <label for="html">HTML</label>
+                <input type="checkbox" id="css" name="interest" value="css">
+                <label for="css">CSS</label>
+                <input type="checkbox" id="js" name="interest" value="js">
+                <label for="js">JavaScript</label>
+                <br><br>
+
+                <label for="idproof">Upload College ID:</label><br>
+                <input type="file" id="idproof" name="idproof">
+                <br><br>
+
+                <label for="msg">Any Questions:</label><br>
+                <textarea id="msg" name="msg" rows="4" cols="35" placeholder="Write here..."></textarea>
+                <br><br>
+
+                <button type="submit">Submit</button>
+                <button type="reset">Reset</button>
+            </form>
+        </section>
+
+        <hr>
+
+        <aside>
+            <h3>Useful Links</h3>
+            <ul>
+                <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank">MDN HTML Docs</a></li>
+                <li><a href="https://www.w3schools.com/html/" target="_blank">W3Schools HTML</a></li>
+            </ul>
+        </aside>
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>Contact: <a href="mailto:adityaranjankumar0011@gmail.com">E-mail</a> | <a href="tel:+910000000000">Call</a></p>
+        <p>Made by Aditya Ranjan Kumar - 1st Sem B.Tech CSE (AI/ML)</p>
+    </footer>
+
+</body>
+</html>
